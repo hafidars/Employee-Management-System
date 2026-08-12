@@ -10,6 +10,10 @@ The Employee Management System is a web-based application designed to simplify e
 
 ---
 
+## 📖 Overview
+Picture1.png
+---
+
 ## ✨ Features
 
 - ➕ Add new employees
